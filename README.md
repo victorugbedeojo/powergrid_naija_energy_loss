@@ -234,4 +234,4 @@ powergrid-naija-energy-loss/
 
 ## Author
 
-**Kadama**, data analyst (MySQL, Power BI, Excel). Open to remote and local opportunities.
+**Adama**, data analyst (MySQL, Power BI, Excel). Open to remote and local opportunities.
