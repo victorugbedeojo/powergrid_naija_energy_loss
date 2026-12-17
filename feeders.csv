@@ -1,0 +1,37 @@
+feeder_id,feeder_name,voltage_kv,business_unit_id,feeder_type,capacity_mw
+FDR001,Abakpa 11kV,11,BU02,Urban,6.5
+FDR002,Ogui 33kV,33,BU01,Industrial,18.0
+FDR003,Emene 11kV,11,BU03,Urban,5.0
+FDR004,GRA 11kV,11,BU04,Urban,7.2
+FDR005,Nsukka Rural 11kV,11,BU06,Rural,3.5
+FDR006,Ogui Road 11kV,11,BU01,Urban,6.0
+FDR007,Uwani 11kV,11,BU01,Urban,5.5
+FDR008,Independence Layout 11kV,11,BU01,Urban,6.8
+FDR009,Coal Camp 11kV,11,BU01,Mixed,4.2
+FDR010,Achara 11kV,11,BU01,Mixed,4.0
+FDR011,Nike Road 11kV,11,BU02,Urban,5.8
+FDR012,Iva Valley 11kV,11,BU02,Urban,5.2
+FDR013,Ugwuaji 11kV,11,BU02,Mixed,4.5
+FDR014,Trans-Ekulu 11kV,11,BU02,Urban,6.4
+FDR015,Ngwo Road 11kV,11,BU02,Mixed,3.8
+FDR016,Emene Industrial 33kV,33,BU03,Industrial,16.0
+FDR017,Ugwuomu 11kV,11,BU03,Mixed,4.6
+FDR018,Obeagu 11kV,11,BU03,Mixed,4.1
+FDR019,Amorji 11kV,11,BU03,Rural,3.2
+FDR020,Nkwo Emene 11kV,11,BU03,Urban,5.0
+FDR021,Okpara Avenue 11kV,11,BU04,Urban,7.0
+FDR022,Polo Park 11kV,11,BU04,Urban,6.2
+FDR023,Amaechi 11kV,11,BU04,Urban,5.6
+FDR024,Maryland 11kV,11,BU04,Urban,5.9
+FDR025,Government House 11kV,11,BU04,Urban,6.6
+FDR026,Awka Central 33kV,33,BU05,Industrial,18.0
+FDR027,Amawbia 11kV,11,BU05,Urban,5.4
+FDR028,Nibo 11kV,11,BU05,Rural,3.4
+FDR029,Okpuno 11kV,11,BU05,Mixed,4.4
+FDR030,Ifite 11kV,11,BU05,Urban,5.1
+FDR031,Nise 11kV,11,BU05,Mixed,3.9
+FDR032,Nsukka Town 11kV,11,BU06,Urban,5.6
+FDR033,Obukpa 11kV,11,BU06,Rural,3.0
+FDR034,Opi 11kV,11,BU06,Rural,2.8
+FDR035,Edem 11kV,11,BU06,Rural,2.6
+FDR036,Ibagwa-Aka 11kV,11,BU06,Rural,3.1

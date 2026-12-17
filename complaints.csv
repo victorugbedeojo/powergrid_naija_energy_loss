@@ -1,0 +1,801 @@
+complaint_id,customer_id,complaint_type,channel,date_logged,date_resolved,resolution_days,status
+CMP0001,CUS0003,Estimated billing,Mobile app,2025-07-01,2025-07-08,7,Resolved
+CMP0002,CUS0319,Low voltage,Call center,2025-07-01,2025-07-03,2,Resolved
+CMP0003,CUS0367,New connection delay,Walk-in,2025-07-01,2025-07-11,10,Resolved
+CMP0004,CUS0673,Faulty meter,Walk-in,2025-07-01,2025-07-06,5,Resolved
+CMP0005,CUS0940,Wrong tariff band,Call center,2025-07-01,2025-07-12,11,Resolved
+CMP0006,CUS1275,Faulty meter,Mobile app,2025-07-01,2025-07-10,9,Resolved
+CMP0007,CUS1375,Estimated billing,Social media,2025-07-01,2025-07-07,6,Resolved
+CMP0008,CUS0142,Billing dispute,Call center,2025-07-02,2025-07-08,6,Resolved
+CMP0009,CUS0817,Faulty meter,Walk-in,2025-07-02,2025-07-12,10,Resolved
+CMP0010,CUS1035,Wrong tariff band,Social media,2025-07-02,2025-08-13,42,Escalated
+CMP0011,CUS0179,No supply,Mobile app,2025-07-03,2025-07-04,1,Resolved
+CMP0012,CUS1555,Billing dispute,Call center,2025-07-03,2025-07-09,6,Resolved
+CMP0013,CUS1958,Low voltage,Mobile app,2025-07-04,2025-07-13,9,Resolved
+CMP0014,CUS0929,New connection delay,Social media,2025-07-05,2025-07-20,15,Escalated
+CMP0015,CUS0951,Faulty meter,Social media,2025-07-05,2025-07-29,24,Escalated
+CMP0016,CUS1489,Billing dispute,Mobile app,2025-07-05,2025-07-08,3,Resolved
+CMP0017,CUS1852,Billing dispute,Social media,2025-07-05,2025-07-08,3,Resolved
+CMP0018,CUS0567,Disconnection,Social media,2025-07-06,2025-07-10,4,Resolved
+CMP0019,CUS1135,New connection delay,Walk-in,2025-07-06,2025-07-13,7,Resolved
+CMP0020,CUS0050,Faulty meter,Walk-in,2025-07-07,2025-07-15,8,Resolved
+CMP0021,CUS0461,Billing dispute,Walk-in,2025-07-07,2025-07-13,6,Resolved
+CMP0022,CUS0505,No supply,Mobile app,2025-07-07,2025-07-10,3,Resolved
+CMP0023,CUS0549,Billing dispute,Walk-in,2025-07-07,2025-07-15,8,Resolved
+CMP0024,CUS1395,Billing dispute,Call center,2025-07-07,2025-07-14,7,Resolved
+CMP0025,CUS1774,Faulty meter,Social media,2025-07-07,2025-07-24,17,Escalated
+CMP0026,CUS0017,Disconnection,Walk-in,2025-07-08,2025-07-11,3,Resolved
+CMP0027,CUS1088,Faulty meter,Social media,2025-07-09,2025-07-12,3,Resolved
+CMP0028,CUS0396,Billing dispute,Walk-in,2025-07-10,2025-07-13,3,Resolved
+CMP0029,CUS0639,Billing dispute,Mobile app,2025-07-10,2025-07-17,7,Resolved
+CMP0030,CUS0959,No supply,Walk-in,2025-07-10,2025-07-13,3,Resolved
+CMP0031,CUS1038,Low voltage,Mobile app,2025-07-10,2025-07-20,10,Resolved
+CMP0032,CUS1917,No supply,Call center,2025-07-10,2025-07-11,1,Resolved
+CMP0033,CUS0004,Wrong tariff band,Call center,2025-07-11,2025-08-10,30,Escalated
+CMP0034,CUS0183,No supply,Mobile app,2025-07-11,2025-07-13,2,Resolved
+CMP0035,CUS0407,Faulty meter,Call center,2025-07-11,2025-07-23,12,Resolved
+CMP0036,CUS1480,No supply,Walk-in,2025-07-11,2025-07-14,3,Resolved
+CMP0037,CUS0928,No supply,Mobile app,2025-07-12,2025-07-13,1,Resolved
+CMP0038,CUS1370,Faulty meter,Walk-in,2025-07-12,2025-08-01,20,Escalated
+CMP0039,CUS0083,Faulty meter,Walk-in,2025-07-13,2025-08-22,40,Escalated
+CMP0040,CUS0875,Billing dispute,Call center,2025-07-13,2025-08-05,23,Escalated
+CMP0041,CUS0062,Low voltage,Walk-in,2025-07-15,2025-07-16,1,Resolved
+CMP0042,CUS0604,Estimated billing,Call center,2025-07-15,2025-07-22,7,Resolved
+CMP0043,CUS1257,Faulty meter,Social media,2025-07-15,2025-08-03,19,Escalated
+CMP0044,CUS1332,Billing dispute,Call center,2025-07-15,2025-07-20,5,Resolved
+CMP0045,CUS0089,No supply,Walk-in,2025-07-17,2025-07-20,3,Resolved
+CMP0046,CUS0255,Low voltage,Call center,2025-07-17,2025-07-28,11,Resolved
+CMP0047,CUS0579,Wrong tariff band,Call center,2025-07-17,2025-07-27,10,Resolved
+CMP0048,CUS1844,No supply,Call center,2025-07-17,2025-07-18,1,Resolved
+CMP0049,CUS0391,Billing dispute,Walk-in,2025-07-18,2025-07-23,5,Resolved
+CMP0050,CUS1122,Low voltage,Walk-in,2025-07-18,2025-07-21,3,Resolved
+CMP0051,CUS0474,Low voltage,Call center,2025-07-19,2025-07-22,3,Resolved
+CMP0052,CUS0970,No supply,Social media,2025-07-19,2025-07-20,1,Resolved
+CMP0053,CUS1837,Faulty meter,Social media,2025-07-19,2025-08-07,19,Escalated
+CMP0054,CUS0881,Billing dispute,Mobile app,2025-07-20,2025-07-30,10,Resolved
+CMP0055,CUS1868,Estimated billing,Call center,2025-07-20,2025-07-24,4,Resolved
+CMP0056,CUS1373,No supply,Social media,2025-07-22,2025-07-24,2,Resolved
+CMP0057,CUS1153,Estimated billing,Walk-in,2025-07-23,2025-07-29,6,Resolved
+CMP0058,CUS1203,No supply,Call center,2025-07-23,2025-07-24,1,Resolved
+CMP0059,CUS1840,Low voltage,Mobile app,2025-07-23,2025-07-25,2,Resolved
+CMP0060,CUS0609,Faulty meter,Walk-in,2025-07-24,2025-07-29,5,Resolved
+CMP0061,CUS0912,New connection delay,Mobile app,2025-07-24,2025-08-10,17,Escalated
+CMP0062,CUS1321,Wrong tariff band,Call center,2025-07-24,2025-08-12,19,Escalated
+CMP0063,CUS1441,No supply,Social media,2025-07-25,2025-07-29,4,Resolved
+CMP0064,CUS1734,Billing dispute,Mobile app,2025-07-25,2025-07-31,6,Resolved
+CMP0065,CUS0240,No supply,Walk-in,2025-07-26,2025-07-31,5,Resolved
+CMP0066,CUS1547,Faulty meter,Call center,2025-07-26,2025-07-28,2,Resolved
+CMP0067,CUS0057,Faulty meter,Mobile app,2025-07-27,2025-08-06,10,Resolved
+CMP0068,CUS0139,Billing dispute,Call center,2025-07-27,2025-07-31,4,Resolved
+CMP0069,CUS0725,Estimated billing,Call center,2025-07-27,2025-07-31,4,Resolved
+CMP0070,CUS1320,Faulty meter,Call center,2025-07-27,2025-08-04,8,Resolved
+CMP0071,CUS1665,No supply,Call center,2025-07-28,2025-08-01,4,Resolved
+CMP0072,CUS1241,Estimated billing,Social media,2025-07-29,2025-08-01,3,Resolved
+CMP0073,CUS1803,Low voltage,Call center,2025-07-29,2025-08-01,3,Resolved
+CMP0074,CUS0588,No supply,Walk-in,2025-07-30,2025-08-05,6,Resolved
+CMP0075,CUS1275,Billing dispute,Walk-in,2025-07-30,2025-08-10,11,Resolved
+CMP0076,CUS0064,Billing dispute,Walk-in,2025-07-31,2025-08-05,5,Resolved
+CMP0077,CUS0139,Wrong tariff band,Walk-in,2025-07-31,2025-08-13,13,Resolved
+CMP0078,CUS0623,Disconnection,Mobile app,2025-07-31,2025-08-04,4,Resolved
+CMP0079,CUS1039,Billing dispute,Call center,2025-07-31,2025-08-03,3,Resolved
+CMP0080,CUS1098,No supply,Call center,2025-07-31,2025-08-01,1,Resolved
+CMP0081,CUS0038,Estimated billing,Call center,2025-08-01,2025-08-03,2,Resolved
+CMP0082,CUS1166,Estimated billing,Mobile app,2025-08-01,2025-08-14,13,Resolved
+CMP0083,CUS1550,Low voltage,Social media,2025-08-01,2025-08-03,2,Resolved
+CMP0084,CUS0274,Estimated billing,Walk-in,2025-08-02,2025-08-15,13,Resolved
+CMP0085,CUS0579,No supply,Call center,2025-08-03,2025-08-06,3,Resolved
+CMP0086,CUS0625,Estimated billing,Social media,2025-08-04,2025-08-12,8,Resolved
+CMP0087,CUS0647,Disconnection,Walk-in,2025-08-04,2025-08-09,5,Resolved
+CMP0088,CUS0334,Billing dispute,Mobile app,2025-08-05,2025-08-07,2,Resolved
+CMP0089,CUS0516,Wrong tariff band,Call center,2025-08-05,2025-08-17,12,Resolved
+CMP0090,CUS0551,Estimated billing,Mobile app,2025-08-05,2025-08-12,7,Resolved
+CMP0091,CUS1124,Low voltage,Social media,2025-08-05,2025-08-09,4,Resolved
+CMP0092,CUS0072,Wrong tariff band,Walk-in,2025-08-06,2025-08-25,19,Escalated
+CMP0093,CUS0671,No supply,Walk-in,2025-08-06,2025-08-10,4,Resolved
+CMP0094,CUS0849,Billing dispute,Walk-in,2025-08-06,2025-08-23,17,Escalated
+CMP0095,CUS1551,Estimated billing,Social media,2025-08-06,2025-08-13,7,Resolved
+CMP0096,CUS0182,Estimated billing,Call center,2025-08-07,2025-08-27,20,Escalated
+CMP0097,CUS0607,Billing dispute,Social media,2025-08-07,2025-08-12,5,Resolved
+CMP0098,CUS1635,Wrong tariff band,Call center,2025-08-07,2025-09-30,54,Escalated
+CMP0099,CUS1548,Faulty meter,Call center,2025-08-08,2025-08-14,6,Resolved
+CMP0100,CUS0964,Faulty meter,Walk-in,2025-08-09,2025-08-17,8,Resolved
+CMP0101,CUS1228,No supply,Mobile app,2025-08-09,2025-08-12,3,Resolved
+CMP0102,CUS1273,Wrong tariff band,Call center,2025-08-09,2025-08-20,11,Resolved
+CMP0103,CUS1169,No supply,Call center,2025-08-10,2025-08-12,2,Resolved
+CMP0104,CUS1537,Billing dispute,Mobile app,2025-08-12,2025-08-18,6,Resolved
+CMP0105,CUS0371,Billing dispute,Walk-in,2025-08-13,2025-08-20,7,Resolved
+CMP0106,CUS0921,Low voltage,Walk-in,2025-08-13,2025-08-18,5,Resolved
+CMP0107,CUS1019,Billing dispute,Call center,2025-08-14,2025-08-17,3,Resolved
+CMP0108,CUS1341,No supply,Call center,2025-08-14,2025-08-17,3,Resolved
+CMP0109,CUS1378,Disconnection,Call center,2025-08-14,2025-08-21,7,Resolved
+CMP0110,CUS0245,Faulty meter,Social media,2025-08-15,2025-08-19,4,Resolved
+CMP0111,CUS0845,Billing dispute,Call center,2025-08-15,2025-08-22,7,Resolved
+CMP0112,CUS1607,No supply,Call center,2025-08-15,2025-08-19,4,Resolved
+CMP0113,CUS1760,Estimated billing,Walk-in,2025-08-17,2025-08-29,12,Resolved
+CMP0114,CUS1174,Faulty meter,Call center,2025-08-18,2025-08-27,9,Resolved
+CMP0115,CUS1814,Billing dispute,Social media,2025-08-18,2025-08-26,8,Resolved
+CMP0116,CUS0814,Faulty meter,Call center,2025-08-19,2025-08-30,11,Resolved
+CMP0117,CUS0887,Billing dispute,Social media,2025-08-19,2025-08-29,10,Resolved
+CMP0118,CUS1887,Low voltage,Call center,2025-08-19,2025-08-21,2,Resolved
+CMP0119,CUS0132,Low voltage,Walk-in,2025-08-20,2025-08-26,6,Resolved
+CMP0120,CUS1902,Low voltage,Call center,2025-08-21,2025-08-26,5,Resolved
+CMP0121,CUS1344,Low voltage,Mobile app,2025-08-22,2025-08-23,1,Resolved
+CMP0122,CUS0019,Estimated billing,Walk-in,2025-08-23,2025-08-31,8,Resolved
+CMP0123,CUS0241,Estimated billing,Mobile app,2025-08-23,2025-09-04,12,Resolved
+CMP0124,CUS1305,Low voltage,Mobile app,2025-08-23,2025-08-27,4,Resolved
+CMP0125,CUS0391,No supply,Mobile app,2025-08-24,2025-08-31,7,Resolved
+CMP0126,CUS0658,Estimated billing,Call center,2025-08-24,2025-09-01,8,Resolved
+CMP0127,CUS0218,Estimated billing,Call center,2025-08-25,2025-08-29,4,Resolved
+CMP0128,CUS1292,Estimated billing,Call center,2025-08-25,2025-09-02,8,Resolved
+CMP0129,CUS1435,Estimated billing,Call center,2025-08-25,2025-08-30,5,Resolved
+CMP0130,CUS1472,Low voltage,Walk-in,2025-08-25,2025-08-29,4,Resolved
+CMP0131,CUS0052,New connection delay,Call center,2025-08-26,2025-09-16,21,Escalated
+CMP0132,CUS0951,Billing dispute,Walk-in,2025-08-26,2025-09-06,11,Resolved
+CMP0133,CUS1658,No supply,Social media,2025-08-26,2025-08-27,1,Resolved
+CMP0134,CUS1698,No supply,Walk-in,2025-08-26,2025-08-27,1,Resolved
+CMP0135,CUS0134,Billing dispute,Walk-in,2025-08-27,2025-09-17,21,Escalated
+CMP0136,CUS0805,No supply,Social media,2025-08-27,2025-08-29,2,Resolved
+CMP0137,CUS1674,Faulty meter,Call center,2025-08-27,2025-09-08,12,Resolved
+CMP0138,CUS0403,Billing dispute,Call center,2025-08-28,2025-09-02,5,Resolved
+CMP0139,CUS0897,Estimated billing,Call center,2025-08-28,2025-08-31,3,Resolved
+CMP0140,CUS1868,Estimated billing,Call center,2025-08-28,2025-09-04,7,Resolved
+CMP0141,CUS0046,Estimated billing,Social media,2025-08-29,2025-10-01,33,Escalated
+CMP0142,CUS0433,Faulty meter,Walk-in,2025-08-30,2025-09-12,13,Resolved
+CMP0143,CUS1554,Estimated billing,Mobile app,2025-08-31,2025-09-04,4,Resolved
+CMP0144,CUS1759,Wrong tariff band,Social media,2025-08-31,2025-09-12,12,Resolved
+CMP0145,CUS0315,Billing dispute,Social media,2025-09-01,2025-09-06,5,Resolved
+CMP0146,CUS0633,Billing dispute,Mobile app,2025-09-02,2025-09-16,14,Resolved
+CMP0147,CUS0670,No supply,Mobile app,2025-09-02,2025-09-03,1,Resolved
+CMP0148,CUS1719,Disconnection,Walk-in,2025-09-02,2025-09-11,9,Resolved
+CMP0149,CUS0099,Billing dispute,Walk-in,2025-09-03,2025-09-11,8,Resolved
+CMP0150,CUS1263,Estimated billing,Call center,2025-09-03,2025-09-13,10,Resolved
+CMP0151,CUS0686,Billing dispute,Mobile app,2025-09-04,2025-09-12,8,Resolved
+CMP0152,CUS1919,Faulty meter,Call center,2025-09-04,2025-09-16,12,Resolved
+CMP0153,CUS0073,Wrong tariff band,Call center,2025-09-05,2025-09-08,3,Resolved
+CMP0154,CUS0744,No supply,Social media,2025-09-05,2025-09-07,2,Resolved
+CMP0155,CUS0808,Billing dispute,Mobile app,2025-09-06,2025-09-15,9,Resolved
+CMP0156,CUS1534,Low voltage,Walk-in,2025-09-07,2025-09-23,16,Escalated
+CMP0157,CUS1331,Billing dispute,Call center,2025-09-08,2025-09-15,7,Resolved
+CMP0158,CUS0162,No supply,Walk-in,2025-09-09,2025-09-11,2,Resolved
+CMP0159,CUS0825,Low voltage,Walk-in,2025-09-09,2025-09-13,4,Resolved
+CMP0160,CUS1471,Billing dispute,Call center,2025-09-09,2025-09-14,5,Resolved
+CMP0161,CUS1730,Estimated billing,Walk-in,2025-09-09,2025-09-20,11,Resolved
+CMP0162,CUS1745,Low voltage,Call center,2025-09-09,2025-09-16,7,Resolved
+CMP0163,CUS0690,No supply,Call center,2025-09-10,2025-09-13,3,Resolved
+CMP0164,CUS1838,Faulty meter,Mobile app,2025-09-10,2025-09-19,9,Resolved
+CMP0165,CUS0424,No supply,Call center,2025-09-12,2025-09-13,1,Resolved
+CMP0166,CUS0687,Wrong tariff band,Call center,2025-09-12,2025-10-16,34,Escalated
+CMP0167,CUS0861,Wrong tariff band,Social media,2025-09-12,2025-09-19,7,Resolved
+CMP0168,CUS1326,Billing dispute,Social media,2025-09-12,2025-09-13,1,Resolved
+CMP0169,CUS0173,Wrong tariff band,Mobile app,2025-09-13,2025-09-27,14,Resolved
+CMP0170,CUS0739,Estimated billing,Call center,2025-09-13,2025-09-21,8,Resolved
+CMP0171,CUS0507,Faulty meter,Call center,2025-09-14,2025-09-21,7,Resolved
+CMP0172,CUS1730,Low voltage,Social media,2025-09-14,2025-09-22,8,Resolved
+CMP0173,CUS1926,Low voltage,Walk-in,2025-09-14,2025-09-16,2,Resolved
+CMP0174,CUS0347,No supply,Call center,2025-09-15,2025-09-17,2,Resolved
+CMP0175,CUS0468,Estimated billing,Call center,2025-09-15,2025-09-20,5,Resolved
+CMP0176,CUS1035,Disconnection,Call center,2025-09-15,2025-09-16,1,Resolved
+CMP0177,CUS0212,Faulty meter,Walk-in,2025-09-16,2025-09-29,13,Resolved
+CMP0178,CUS1223,Low voltage,Mobile app,2025-09-16,2025-09-19,3,Resolved
+CMP0179,CUS1684,Billing dispute,Walk-in,2025-09-17,2025-09-22,5,Resolved
+CMP0180,CUS1121,No supply,Mobile app,2025-09-18,2025-09-21,3,Resolved
+CMP0181,CUS0766,Billing dispute,Mobile app,2025-09-19,2025-09-21,2,Resolved
+CMP0182,CUS1354,Estimated billing,Mobile app,2025-09-19,2025-09-23,4,Resolved
+CMP0183,CUS1362,Billing dispute,Call center,2025-09-19,2025-09-23,4,Resolved
+CMP0184,CUS1428,Faulty meter,Call center,2025-09-19,2025-10-09,20,Escalated
+CMP0185,CUS0264,Estimated billing,Walk-in,2025-09-20,2025-09-27,7,Resolved
+CMP0186,CUS0648,Low voltage,Walk-in,2025-09-20,2025-09-25,5,Resolved
+CMP0187,CUS1434,Billing dispute,Social media,2025-09-20,2025-09-26,6,Resolved
+CMP0188,CUS1484,Estimated billing,Social media,2025-09-20,2025-10-01,11,Resolved
+CMP0189,CUS1619,Billing dispute,Social media,2025-09-20,2025-09-26,6,Resolved
+CMP0190,CUS1684,Wrong tariff band,Call center,2025-09-20,2025-10-02,12,Resolved
+CMP0191,CUS0226,Disconnection,Call center,2025-09-21,2025-09-23,2,Resolved
+CMP0192,CUS0931,Low voltage,Call center,2025-09-21,2025-09-22,1,Resolved
+CMP0193,CUS0009,Billing dispute,Social media,2025-09-22,2025-09-26,4,Resolved
+CMP0194,CUS0448,Billing dispute,Call center,2025-09-22,2025-09-26,4,Resolved
+CMP0195,CUS0766,Disconnection,Call center,2025-09-22,2025-09-24,2,Resolved
+CMP0196,CUS0892,Disconnection,Social media,2025-09-22,2025-09-26,4,Resolved
+CMP0197,CUS1030,Faulty meter,Social media,2025-09-22,2025-10-14,22,Escalated
+CMP0198,CUS1184,Wrong tariff band,Social media,2025-09-22,2025-11-14,53,Escalated
+CMP0199,CUS0359,Billing dispute,Social media,2025-09-23,2025-09-29,6,Resolved
+CMP0200,CUS0496,No supply,Call center,2025-09-23,2025-09-24,1,Resolved
+CMP0201,CUS1070,No supply,Call center,2025-09-23,2025-09-25,2,Resolved
+CMP0202,CUS0760,Estimated billing,Call center,2025-09-24,2025-09-30,6,Resolved
+CMP0203,CUS1133,Estimated billing,Call center,2025-09-24,2025-09-28,4,Resolved
+CMP0204,CUS1621,No supply,Social media,2025-09-24,2025-09-26,2,Resolved
+CMP0205,CUS0257,Low voltage,Walk-in,2025-09-25,2025-09-27,2,Resolved
+CMP0206,CUS0723,No supply,Call center,2025-09-25,2025-09-28,3,Resolved
+CMP0207,CUS1046,Estimated billing,Social media,2025-09-25,2025-10-02,7,Resolved
+CMP0208,CUS1272,Low voltage,Call center,2025-09-25,2025-09-30,5,Resolved
+CMP0209,CUS1710,New connection delay,Walk-in,2025-09-25,2025-10-11,16,Escalated
+CMP0210,CUS1331,Billing dispute,Mobile app,2025-09-26,2025-10-02,6,Resolved
+CMP0211,CUS0456,Disconnection,Call center,2025-09-27,2025-10-04,7,Resolved
+CMP0212,CUS1113,Wrong tariff band,Call center,2025-09-27,2025-10-25,28,Escalated
+CMP0213,CUS0782,No supply,Mobile app,2025-09-28,2025-09-30,2,Resolved
+CMP0214,CUS0707,Disconnection,Mobile app,2025-09-30,2025-10-09,9,Resolved
+CMP0215,CUS1244,Estimated billing,Walk-in,2025-09-30,2025-10-04,4,Resolved
+CMP0216,CUS1249,No supply,Mobile app,2025-09-30,2025-10-04,4,Resolved
+CMP0217,CUS1729,No supply,Walk-in,2025-09-30,2025-10-02,2,Resolved
+CMP0218,CUS0089,No supply,Mobile app,2025-10-01,2025-10-03,2,Resolved
+CMP0219,CUS0154,Low voltage,Call center,2025-10-01,2025-10-05,4,Resolved
+CMP0220,CUS1589,Estimated billing,Walk-in,2025-10-01,2025-10-07,6,Resolved
+CMP0221,CUS0667,Low voltage,Social media,2025-10-02,2025-10-06,4,Resolved
+CMP0222,CUS1074,Faulty meter,Call center,2025-10-02,2025-10-09,7,Resolved
+CMP0223,CUS0858,Wrong tariff band,Social media,2025-10-03,2025-10-11,8,Resolved
+CMP0224,CUS1027,Wrong tariff band,Call center,2025-10-03,2025-10-13,10,Resolved
+CMP0225,CUS1706,Estimated billing,Call center,2025-10-03,2025-10-05,2,Resolved
+CMP0226,CUS1979,Billing dispute,Mobile app,2025-10-03,2025-10-06,3,Resolved
+CMP0227,CUS0616,Wrong tariff band,Walk-in,2025-10-04,2025-10-17,13,Resolved
+CMP0228,CUS1959,Billing dispute,Call center,2025-10-04,2025-10-07,3,Resolved
+CMP0229,CUS0179,No supply,Mobile app,2025-10-05,2025-10-06,1,Resolved
+CMP0230,CUS1858,Billing dispute,Social media,2025-10-05,2025-10-10,5,Resolved
+CMP0231,CUS1710,Billing dispute,Mobile app,2025-10-06,2025-10-22,16,Escalated
+CMP0232,CUS1165,Estimated billing,Walk-in,2025-10-07,2025-10-10,3,Resolved
+CMP0233,CUS1398,Estimated billing,Mobile app,2025-10-07,2025-10-25,18,Escalated
+CMP0234,CUS0714,Estimated billing,Call center,2025-10-08,2025-10-17,9,Resolved
+CMP0235,CUS1529,Faulty meter,Walk-in,2025-10-08,2025-10-16,8,Resolved
+CMP0236,CUS1941,Billing dispute,Call center,2025-10-08,2025-10-14,6,Resolved
+CMP0237,CUS1011,Wrong tariff band,Call center,2025-10-09,2025-10-21,12,Resolved
+CMP0238,CUS1535,Wrong tariff band,Social media,2025-10-09,2025-10-29,20,Escalated
+CMP0239,CUS1583,No supply,Call center,2025-10-10,2025-10-11,1,Resolved
+CMP0240,CUS0054,No supply,Call center,2025-10-11,2025-10-12,1,Resolved
+CMP0241,CUS0230,Low voltage,Social media,2025-10-11,2025-10-18,7,Resolved
+CMP0242,CUS0544,Billing dispute,Call center,2025-10-13,2025-10-19,6,Resolved
+CMP0243,CUS0644,Billing dispute,Call center,2025-10-13,2025-10-15,2,Resolved
+CMP0244,CUS0535,No supply,Social media,2025-10-14,2025-10-16,2,Resolved
+CMP0245,CUS1301,Estimated billing,Social media,2025-10-14,2025-11-05,22,Escalated
+CMP0246,CUS0357,Faulty meter,Social media,2025-10-15,2025-10-27,12,Resolved
+CMP0247,CUS0093,No supply,Call center,2025-10-16,2025-10-21,5,Resolved
+CMP0248,CUS0671,No supply,Walk-in,2025-10-16,2025-10-19,3,Resolved
+CMP0249,CUS1357,Faulty meter,Mobile app,2025-10-16,2025-10-28,12,Resolved
+CMP0250,CUS1763,Disconnection,Call center,2025-10-16,2025-10-18,2,Resolved
+CMP0251,CUS0399,Faulty meter,Call center,2025-10-17,2025-11-02,16,Escalated
+CMP0252,CUS1802,Disconnection,Social media,2025-10-17,2025-10-22,5,Resolved
+CMP0253,CUS1851,Estimated billing,Social media,2025-10-17,2025-11-02,16,Escalated
+CMP0254,CUS1448,Faulty meter,Social media,2025-10-18,2025-11-03,16,Escalated
+CMP0255,CUS1563,Wrong tariff band,Call center,2025-10-18,2025-10-22,4,Resolved
+CMP0256,CUS1955,Billing dispute,Call center,2025-10-18,2025-10-21,3,Resolved
+CMP0257,CUS0495,New connection delay,Social media,2025-10-19,2025-11-14,26,Escalated
+CMP0258,CUS0162,Wrong tariff band,Social media,2025-10-20,2025-11-10,21,Escalated
+CMP0259,CUS0796,No supply,Call center,2025-10-21,2025-10-23,2,Resolved
+CMP0260,CUS1580,No supply,Call center,2025-10-21,2025-10-29,8,Resolved
+CMP0261,CUS0978,Billing dispute,Social media,2025-10-22,2025-11-08,17,Escalated
+CMP0262,CUS1243,Low voltage,Call center,2025-10-22,2025-10-26,4,Resolved
+CMP0263,CUS0660,Faulty meter,Walk-in,2025-10-24,2025-11-07,14,Resolved
+CMP0264,CUS0882,Estimated billing,Call center,2025-10-25,2025-10-30,5,Resolved
+CMP0265,CUS1060,No supply,Walk-in,2025-10-25,2025-10-26,1,Resolved
+CMP0266,CUS1799,No supply,Mobile app,2025-10-25,2025-10-28,3,Resolved
+CMP0267,CUS0043,No supply,Walk-in,2025-10-26,2025-10-27,1,Resolved
+CMP0268,CUS0741,Estimated billing,Call center,2025-10-26,2025-11-02,7,Resolved
+CMP0269,CUS0852,Billing dispute,Call center,2025-10-26,2025-10-29,3,Resolved
+CMP0270,CUS0851,New connection delay,Call center,2025-10-27,2025-11-29,33,Escalated
+CMP0271,CUS0967,No supply,Mobile app,2025-10-27,2025-11-12,16,Escalated
+CMP0272,CUS0555,No supply,Social media,2025-10-28,2025-10-30,2,Resolved
+CMP0273,CUS0650,Billing dispute,Call center,2025-10-28,2025-11-01,4,Resolved
+CMP0274,CUS1087,No supply,Mobile app,2025-10-28,2025-10-31,3,Resolved
+CMP0275,CUS0732,Billing dispute,Call center,2025-10-29,2025-11-21,23,Escalated
+CMP0276,CUS0786,No supply,Walk-in,2025-10-29,2025-11-02,4,Resolved
+CMP0277,CUS0857,Disconnection,Mobile app,2025-10-29,2025-11-02,4,Resolved
+CMP0278,CUS0030,Low voltage,Mobile app,2025-10-30,2025-11-01,2,Resolved
+CMP0279,CUS1280,Disconnection,Mobile app,2025-10-30,2025-11-01,2,Resolved
+CMP0280,CUS0860,Billing dispute,Social media,2025-11-01,2025-11-06,5,Resolved
+CMP0281,CUS0993,No supply,Call center,2025-11-01,2025-11-04,3,Resolved
+CMP0282,CUS1126,Estimated billing,Social media,2025-11-02,2025-11-13,11,Resolved
+CMP0283,CUS1528,Billing dispute,Mobile app,2025-11-02,2025-11-14,12,Resolved
+CMP0284,CUS1701,Faulty meter,Social media,2025-11-03,2025-11-12,9,Resolved
+CMP0285,CUS1911,No supply,Call center,2025-11-03,2025-11-11,8,Resolved
+CMP0286,CUS0295,Faulty meter,Call center,2025-11-04,2025-11-09,5,Resolved
+CMP0287,CUS0111,Disconnection,Social media,2025-11-08,2025-11-14,6,Resolved
+CMP0288,CUS1302,Low voltage,Mobile app,2025-11-08,2025-11-17,9,Resolved
+CMP0289,CUS1621,No supply,Call center,2025-11-08,2025-11-12,4,Resolved
+CMP0290,CUS0549,Estimated billing,Call center,2025-11-09,2025-11-15,6,Resolved
+CMP0291,CUS1248,Billing dispute,Call center,2025-11-09,2025-11-24,15,Escalated
+CMP0292,CUS1312,Estimated billing,Call center,2025-11-09,2025-11-23,14,Resolved
+CMP0293,CUS0198,Estimated billing,Walk-in,2025-11-10,2025-11-23,13,Resolved
+CMP0294,CUS0577,Wrong tariff band,Walk-in,2025-11-11,2025-11-18,7,Resolved
+CMP0295,CUS1456,Estimated billing,Social media,2025-11-11,2025-11-14,3,Resolved
+CMP0296,CUS1962,No supply,Call center,2025-11-11,2025-11-20,9,Resolved
+CMP0297,CUS1390,Estimated billing,Walk-in,2025-11-12,2025-11-18,6,Resolved
+CMP0298,CUS1505,Estimated billing,Call center,2025-11-12,2025-11-16,4,Resolved
+CMP0299,CUS1770,Faulty meter,Walk-in,2025-11-12,2025-11-20,8,Resolved
+CMP0300,CUS0146,Estimated billing,Mobile app,2025-11-13,2025-11-17,4,Resolved
+CMP0301,CUS0154,Estimated billing,Social media,2025-11-13,2025-11-24,11,Resolved
+CMP0302,CUS0457,Estimated billing,Call center,2025-11-13,2025-12-02,19,Escalated
+CMP0303,CUS0409,Low voltage,Social media,2025-11-14,2025-11-18,4,Resolved
+CMP0304,CUS0675,Faulty meter,Social media,2025-11-14,2025-11-27,13,Resolved
+CMP0305,CUS1761,No supply,Call center,2025-11-15,2025-11-17,2,Resolved
+CMP0306,CUS1929,Disconnection,Call center,2025-11-16,2025-11-17,1,Resolved
+CMP0307,CUS0020,Faulty meter,Call center,2025-11-17,2025-11-27,10,Resolved
+CMP0308,CUS0399,Billing dispute,Walk-in,2025-11-17,2025-11-19,2,Resolved
+CMP0309,CUS1966,Estimated billing,Walk-in,2025-11-17,2025-11-20,3,Resolved
+CMP0310,CUS0605,Faulty meter,Mobile app,2025-11-18,2025-11-30,12,Resolved
+CMP0311,CUS1596,Faulty meter,Walk-in,2025-11-18,2025-12-09,21,Escalated
+CMP0312,CUS0278,No supply,Mobile app,2025-11-19,2025-11-20,1,Resolved
+CMP0313,CUS0444,Billing dispute,Call center,2025-11-19,2025-12-13,24,Escalated
+CMP0314,CUS0473,No supply,Call center,2025-11-19,2025-11-20,1,Resolved
+CMP0315,CUS0852,Estimated billing,Mobile app,2025-11-20,2025-11-26,6,Resolved
+CMP0316,CUS1018,Faulty meter,Call center,2025-11-20,2025-11-26,6,Resolved
+CMP0317,CUS1663,New connection delay,Mobile app,2025-11-20,2025-12-14,24,Escalated
+CMP0318,CUS0391,No supply,Walk-in,2025-11-21,2025-11-23,2,Resolved
+CMP0319,CUS1475,No supply,Walk-in,2025-11-21,2025-11-22,1,Resolved
+CMP0320,CUS0458,Estimated billing,Call center,2025-11-22,2025-11-30,8,Resolved
+CMP0321,CUS0719,Faulty meter,Mobile app,2025-11-22,2025-11-27,5,Resolved
+CMP0322,CUS0728,New connection delay,Call center,2025-11-23,2025-12-15,22,Escalated
+CMP0323,CUS1786,Billing dispute,Walk-in,2025-11-23,2025-11-27,4,Resolved
+CMP0324,CUS0282,Estimated billing,Mobile app,2025-11-24,2025-11-30,6,Resolved
+CMP0325,CUS1021,Billing dispute,Call center,2025-11-24,2025-12-04,10,Resolved
+CMP0326,CUS0027,Billing dispute,Call center,2025-11-25,2025-11-29,4,Resolved
+CMP0327,CUS0129,Wrong tariff band,Mobile app,2025-11-25,2025-12-01,6,Resolved
+CMP0328,CUS0422,Wrong tariff band,Call center,2025-11-25,2025-12-07,12,Resolved
+CMP0329,CUS1556,No supply,Social media,2025-11-25,2025-11-27,2,Resolved
+CMP0330,CUS1888,Faulty meter,Walk-in,2025-11-25,2025-12-06,11,Resolved
+CMP0331,CUS1272,No supply,Walk-in,2025-11-26,2025-11-27,1,Resolved
+CMP0332,CUS0584,Billing dispute,Mobile app,2025-11-27,2025-12-04,7,Resolved
+CMP0333,CUS1526,No supply,Walk-in,2025-11-27,2025-11-28,1,Resolved
+CMP0334,CUS0927,Estimated billing,Mobile app,2025-11-28,2025-12-05,7,Resolved
+CMP0335,CUS1561,Low voltage,Call center,2025-11-28,2025-12-01,3,Resolved
+CMP0336,CUS0995,Billing dispute,Call center,2025-11-29,2025-12-08,9,Resolved
+CMP0337,CUS1487,Estimated billing,Call center,2025-11-29,2025-12-20,21,Escalated
+CMP0338,CUS0020,No supply,Walk-in,2025-11-30,2025-12-02,2,Resolved
+CMP0339,CUS1038,Disconnection,Walk-in,2025-11-30,2025-12-02,2,Resolved
+CMP0340,CUS1057,Wrong tariff band,Social media,2025-11-30,2025-12-05,5,Resolved
+CMP0341,CUS1549,Low voltage,Call center,2025-11-30,2025-12-03,3,Resolved
+CMP0342,CUS0040,Billing dispute,Call center,2025-12-01,2025-12-04,3,Resolved
+CMP0343,CUS0488,Estimated billing,Walk-in,2025-12-01,2025-12-05,4,Resolved
+CMP0344,CUS1788,Billing dispute,Social media,2025-12-02,2025-12-08,6,Resolved
+CMP0345,CUS0062,Faulty meter,Walk-in,2025-12-04,2025-12-12,8,Resolved
+CMP0346,CUS1695,Disconnection,Mobile app,2025-12-04,2025-12-07,3,Resolved
+CMP0347,CUS0520,Billing dispute,Social media,2025-12-05,2025-12-09,4,Resolved
+CMP0348,CUS0612,Estimated billing,Social media,2025-12-05,2025-12-17,12,Resolved
+CMP0349,CUS0731,Wrong tariff band,Mobile app,2025-12-05,2025-12-20,15,Escalated
+CMP0350,CUS1937,Disconnection,Call center,2025-12-05,2025-12-07,2,Resolved
+CMP0351,CUS0607,No supply,Walk-in,2025-12-06,2025-12-10,4,Resolved
+CMP0352,CUS1217,Billing dispute,Social media,2025-12-06,2025-12-25,19,Escalated
+CMP0353,CUS1276,Disconnection,Call center,2025-12-06,2025-12-07,1,Resolved
+CMP0354,CUS1392,Estimated billing,Call center,2025-12-06,2025-12-08,2,Resolved
+CMP0355,CUS1807,Estimated billing,Walk-in,2025-12-08,2025-12-12,4,Resolved
+CMP0356,CUS0273,Estimated billing,Walk-in,2025-12-09,2025-12-21,12,Resolved
+CMP0357,CUS0713,Estimated billing,Mobile app,2025-12-09,2025-12-20,11,Resolved
+CMP0358,CUS0795,Estimated billing,Call center,2025-12-09,2025-12-16,7,Resolved
+CMP0359,CUS0816,Faulty meter,Social media,2025-12-09,2025-12-20,11,Resolved
+CMP0360,CUS1629,No supply,Call center,2025-12-10,2025-12-11,1,Resolved
+CMP0361,CUS0292,Faulty meter,Social media,2025-12-11,2025-12-15,4,Resolved
+CMP0362,CUS0717,No supply,Mobile app,2025-12-12,2025-12-13,1,Resolved
+CMP0363,CUS1595,No supply,Social media,2025-12-12,2025-12-15,3,Resolved
+CMP0364,CUS0724,Billing dispute,Walk-in,2025-12-13,2025-12-16,3,Resolved
+CMP0365,CUS1286,Billing dispute,Call center,2025-12-13,2025-12-18,5,Resolved
+CMP0366,CUS1761,Wrong tariff band,Walk-in,2025-12-13,2025-12-28,15,Escalated
+CMP0367,CUS0487,Estimated billing,Call center,2025-12-14,2025-12-19,5,Resolved
+CMP0368,CUS1884,No supply,Mobile app,2025-12-14,2025-12-15,1,Resolved
+CMP0369,CUS0361,Billing dispute,Call center,2025-12-15,2025-12-20,5,Resolved
+CMP0370,CUS1955,Billing dispute,Walk-in,2025-12-15,2025-12-23,8,Resolved
+CMP0371,CUS0247,No supply,Call center,2025-12-16,2025-12-18,2,Resolved
+CMP0372,CUS0572,Disconnection,Walk-in,2025-12-16,2025-12-18,2,Resolved
+CMP0373,CUS1890,Billing dispute,Walk-in,2025-12-16,2025-12-18,2,Resolved
+CMP0374,CUS0677,Disconnection,Call center,2025-12-17,2025-12-21,4,Resolved
+CMP0375,CUS0700,Estimated billing,Social media,2025-12-17,2025-12-25,8,Resolved
+CMP0376,CUS1557,Faulty meter,Call center,2025-12-17,2025-12-25,8,Resolved
+CMP0377,CUS1781,Estimated billing,Walk-in,2025-12-18,2025-12-20,2,Resolved
+CMP0378,CUS0536,Estimated billing,Mobile app,2025-12-19,2025-12-24,5,Resolved
+CMP0379,CUS0509,No supply,Call center,2025-12-20,2025-12-23,3,Resolved
+CMP0380,CUS0856,Estimated billing,Call center,2025-12-20,2025-12-30,10,Resolved
+CMP0381,CUS0875,Estimated billing,Call center,2025-12-20,2026-01-08,19,Escalated
+CMP0382,CUS1213,Wrong tariff band,Mobile app,2025-12-20,2026-01-08,19,Escalated
+CMP0383,CUS1863,No supply,Call center,2025-12-20,2025-12-22,2,Resolved
+CMP0384,CUS0534,Wrong tariff band,Call center,2025-12-21,2026-01-04,14,Resolved
+CMP0385,CUS1737,Low voltage,Walk-in,2025-12-21,2025-12-22,1,Resolved
+CMP0386,CUS0021,No supply,Walk-in,2025-12-22,2025-12-25,3,Resolved
+CMP0387,CUS0578,No supply,Social media,2025-12-22,2025-12-25,3,Resolved
+CMP0388,CUS0710,Low voltage,Call center,2025-12-22,2025-12-25,3,Resolved
+CMP0389,CUS0197,Faulty meter,Walk-in,2025-12-23,2025-12-29,6,Resolved
+CMP0390,CUS0444,Disconnection,Call center,2025-12-23,2025-12-25,2,Resolved
+CMP0391,CUS0943,Faulty meter,Social media,2025-12-23,2025-12-30,7,Resolved
+CMP0392,CUS1036,No supply,Walk-in,2025-12-23,2025-12-25,2,Resolved
+CMP0393,CUS1418,No supply,Mobile app,2025-12-23,2025-12-25,2,Resolved
+CMP0394,CUS1495,Faulty meter,Call center,2025-12-23,2025-12-28,5,Resolved
+CMP0395,CUS0039,Billing dispute,Walk-in,2025-12-24,2025-12-30,6,Resolved
+CMP0396,CUS1070,New connection delay,Walk-in,2025-12-25,2026-01-26,32,Escalated
+CMP0397,CUS1175,Billing dispute,Mobile app,2025-12-25,2025-12-27,2,Resolved
+CMP0398,CUS1775,Faulty meter,Walk-in,2025-12-25,2026-01-10,16,Escalated
+CMP0399,CUS1946,Faulty meter,Mobile app,2025-12-25,2026-01-07,13,Resolved
+CMP0400,CUS1025,Estimated billing,Call center,2025-12-26,2025-12-29,3,Resolved
+CMP0401,CUS1827,No supply,Mobile app,2025-12-27,2025-12-29,2,Resolved
+CMP0402,CUS0844,Wrong tariff band,Call center,2025-12-28,2026-01-11,14,Resolved
+CMP0403,CUS1365,Low voltage,Mobile app,2025-12-28,2026-01-08,11,Resolved
+CMP0404,CUS0394,Wrong tariff band,Social media,2025-12-29,2026-01-14,16,Escalated
+CMP0405,CUS1748,Low voltage,Walk-in,2025-12-29,2026-01-01,3,Resolved
+CMP0406,CUS0347,Estimated billing,Call center,2025-12-30,2026-01-02,3,Resolved
+CMP0407,CUS0595,Disconnection,Social media,2025-12-30,2026-01-03,4,Resolved
+CMP0408,CUS1226,No supply,Call center,2025-12-30,2026-01-02,3,Resolved
+CMP0409,CUS1423,Faulty meter,Call center,2025-12-30,2026-01-06,7,Resolved
+CMP0410,CUS0254,No supply,Call center,2025-12-31,2026-01-03,3,Resolved
+CMP0411,CUS1131,Faulty meter,Call center,2026-01-01,2026-01-03,2,Resolved
+CMP0412,CUS1861,Estimated billing,Walk-in,2026-01-01,2026-01-04,3,Resolved
+CMP0413,CUS1976,Faulty meter,Mobile app,2026-01-01,2026-01-13,12,Resolved
+CMP0414,CUS0224,Wrong tariff band,Call center,2026-01-02,2026-01-19,17,Escalated
+CMP0415,CUS0599,Faulty meter,Social media,2026-01-02,2026-01-24,22,Escalated
+CMP0416,CUS1175,Wrong tariff band,Call center,2026-01-02,2026-01-11,9,Resolved
+CMP0417,CUS1419,Low voltage,Social media,2026-01-02,2026-01-04,2,Resolved
+CMP0418,CUS0606,Low voltage,Social media,2026-01-04,2026-01-09,5,Resolved
+CMP0419,CUS0303,Low voltage,Social media,2026-01-05,2026-01-19,14,Resolved
+CMP0420,CUS0612,No supply,Mobile app,2026-01-06,2026-01-12,6,Resolved
+CMP0421,CUS1138,Billing dispute,Social media,2026-01-06,2026-01-19,13,Resolved
+CMP0422,CUS1321,No supply,Walk-in,2026-01-06,2026-01-09,3,Resolved
+CMP0423,CUS1347,Low voltage,Call center,2026-01-06,2026-01-12,6,Resolved
+CMP0424,CUS1979,Estimated billing,Walk-in,2026-01-06,2026-02-07,32,Escalated
+CMP0425,CUS0163,Billing dispute,Social media,2026-01-07,2026-01-13,6,Resolved
+CMP0426,CUS1763,Disconnection,Call center,2026-01-07,2026-01-08,1,Resolved
+CMP0427,CUS1808,Wrong tariff band,Call center,2026-01-08,2026-01-14,6,Resolved
+CMP0428,CUS0533,Low voltage,Call center,2026-01-09,2026-01-10,1,Resolved
+CMP0429,CUS0854,No supply,Call center,2026-01-09,2026-01-14,5,Resolved
+CMP0430,CUS1207,Low voltage,Walk-in,2026-01-09,2026-01-17,8,Resolved
+CMP0431,CUS0290,Faulty meter,Call center,2026-01-10,2026-01-16,6,Resolved
+CMP0432,CUS1245,Low voltage,Mobile app,2026-01-10,2026-01-12,2,Resolved
+CMP0433,CUS0164,Billing dispute,Mobile app,2026-01-12,2026-01-20,8,Resolved
+CMP0434,CUS0874,Faulty meter,Social media,2026-01-12,2026-01-29,17,Escalated
+CMP0435,CUS1007,Low voltage,Walk-in,2026-01-13,2026-01-16,3,Resolved
+CMP0436,CUS1331,No supply,Walk-in,2026-01-13,2026-01-14,1,Resolved
+CMP0437,CUS1586,Estimated billing,Mobile app,2026-01-13,2026-01-18,5,Resolved
+CMP0438,CUS0071,No supply,Call center,2026-01-14,2026-01-17,3,Resolved
+CMP0439,CUS0407,No supply,Walk-in,2026-01-14,2026-01-15,1,Resolved
+CMP0440,CUS0514,Billing dispute,Social media,2026-01-14,2026-01-19,5,Resolved
+CMP0441,CUS0795,Disconnection,Call center,2026-01-15,2026-01-19,4,Resolved
+CMP0442,CUS0819,No supply,Mobile app,2026-01-15,2026-01-17,2,Resolved
+CMP0443,CUS1296,Faulty meter,Walk-in,2026-01-15,2026-01-27,12,Resolved
+CMP0444,CUS1472,Faulty meter,Call center,2026-01-15,2026-01-21,6,Resolved
+CMP0445,CUS1987,Faulty meter,Call center,2026-01-15,2026-02-07,23,Escalated
+CMP0446,CUS0294,Faulty meter,Call center,2026-01-16,2026-01-27,11,Resolved
+CMP0447,CUS0433,Disconnection,Call center,2026-01-17,2026-01-22,5,Resolved
+CMP0448,CUS0609,Faulty meter,Mobile app,2026-01-17,2026-01-23,6,Resolved
+CMP0449,CUS0625,Estimated billing,Call center,2026-01-17,2026-01-26,9,Resolved
+CMP0450,CUS1488,Faulty meter,Call center,2026-01-17,2026-02-10,24,Escalated
+CMP0451,CUS0234,Billing dispute,Social media,2026-01-18,2026-01-29,11,Resolved
+CMP0452,CUS0552,Faulty meter,Mobile app,2026-01-18,2026-02-06,19,Escalated
+CMP0453,CUS0762,New connection delay,Mobile app,2026-01-18,2026-01-29,11,Resolved
+CMP0454,CUS0883,Billing dispute,Call center,2026-01-18,2026-01-30,12,Resolved
+CMP0455,CUS1656,No supply,Social media,2026-01-20,2026-01-23,3,Resolved
+CMP0456,CUS1815,Faulty meter,Walk-in,2026-01-20,2026-01-28,8,Resolved
+CMP0457,CUS1911,Estimated billing,Call center,2026-01-20,2026-01-29,9,Resolved
+CMP0458,CUS0488,Billing dispute,Walk-in,2026-01-21,2026-01-28,7,Resolved
+CMP0459,CUS1946,No supply,Mobile app,2026-01-21,2026-01-25,4,Resolved
+CMP0460,CUS1870,Billing dispute,Walk-in,2026-01-22,2026-01-28,6,Resolved
+CMP0461,CUS0582,Low voltage,Mobile app,2026-01-23,2026-01-29,6,Resolved
+CMP0462,CUS0634,Faulty meter,Social media,2026-01-25,2026-02-01,7,Resolved
+CMP0463,CUS1359,Faulty meter,Call center,2026-01-25,2026-01-31,6,Resolved
+CMP0464,CUS1380,Estimated billing,Call center,2026-01-25,2026-02-09,15,Escalated
+CMP0465,CUS1972,No supply,Walk-in,2026-01-26,2026-01-27,1,Resolved
+CMP0466,CUS1690,Disconnection,Mobile app,2026-01-28,2026-01-31,3,Resolved
+CMP0467,CUS0238,Disconnection,Call center,2026-01-29,2026-01-31,2,Resolved
+CMP0468,CUS1218,Faulty meter,Walk-in,2026-01-29,2026-03-05,35,Escalated
+CMP0469,CUS1233,Low voltage,Call center,2026-01-29,2026-02-01,3,Resolved
+CMP0470,CUS1340,Estimated billing,Walk-in,2026-01-29,2026-03-31,61,Escalated
+CMP0471,CUS1392,Billing dispute,Walk-in,2026-01-29,2026-01-31,2,Resolved
+CMP0472,CUS1354,Estimated billing,Walk-in,2026-01-30,2026-02-03,4,Resolved
+CMP0473,CUS0749,No supply,Walk-in,2026-01-31,2026-02-01,1,Resolved
+CMP0474,CUS1617,New connection delay,Call center,2026-01-31,2026-02-13,13,Resolved
+CMP0475,CUS1652,Faulty meter,Mobile app,2026-01-31,2026-02-05,5,Resolved
+CMP0476,CUS0706,Disconnection,Call center,2026-02-01,2026-02-03,2,Resolved
+CMP0477,CUS1243,Billing dispute,Call center,2026-02-01,2026-02-05,4,Resolved
+CMP0478,CUS0135,No supply,Mobile app,2026-02-03,2026-02-06,3,Resolved
+CMP0479,CUS0435,Faulty meter,Call center,2026-02-03,2026-02-20,17,Escalated
+CMP0480,CUS1765,Low voltage,Mobile app,2026-02-03,2026-02-05,2,Resolved
+CMP0481,CUS0639,No supply,Mobile app,2026-02-05,2026-02-07,2,Resolved
+CMP0482,CUS1322,Billing dispute,Call center,2026-02-05,2026-02-15,10,Resolved
+CMP0483,CUS0198,Estimated billing,Walk-in,2026-02-06,2026-02-20,14,Resolved
+CMP0484,CUS0943,Disconnection,Mobile app,2026-02-06,2026-02-10,4,Resolved
+CMP0485,CUS1077,Low voltage,Mobile app,2026-02-06,2026-02-18,12,Resolved
+CMP0486,CUS1104,No supply,Call center,2026-02-06,2026-02-08,2,Resolved
+CMP0487,CUS0270,Low voltage,Walk-in,2026-02-07,2026-02-13,6,Resolved
+CMP0488,CUS0593,Disconnection,Walk-in,2026-02-07,2026-02-10,3,Resolved
+CMP0489,CUS1525,No supply,Mobile app,2026-02-07,2026-02-08,1,Resolved
+CMP0490,CUS0733,Estimated billing,Call center,2026-02-08,2026-02-11,3,Resolved
+CMP0491,CUS1505,Billing dispute,Walk-in,2026-02-08,2026-02-17,9,Resolved
+CMP0492,CUS1724,No supply,Mobile app,2026-02-08,2026-02-11,3,Resolved
+CMP0493,CUS0310,Low voltage,Call center,2026-02-09,2026-02-16,7,Resolved
+CMP0494,CUS0411,No supply,Walk-in,2026-02-09,2026-02-10,1,Resolved
+CMP0495,CUS1596,Disconnection,Walk-in,2026-02-09,2026-02-12,3,Resolved
+CMP0496,CUS0085,Low voltage,Call center,2026-02-10,2026-02-28,18,Escalated
+CMP0497,CUS0384,Low voltage,Walk-in,2026-02-10,2026-02-15,5,Resolved
+CMP0498,CUS0505,Billing dispute,Call center,2026-02-10,2026-02-15,5,Resolved
+CMP0499,CUS1049,New connection delay,Mobile app,2026-02-10,2026-03-16,34,Escalated
+CMP0500,CUS1107,Low voltage,Call center,2026-02-10,2026-02-14,4,Resolved
+CMP0501,CUS1969,No supply,Mobile app,2026-02-10,2026-02-11,1,Resolved
+CMP0502,CUS0836,Estimated billing,Mobile app,2026-02-11,2026-02-17,6,Resolved
+CMP0503,CUS1208,Low voltage,Call center,2026-02-11,2026-02-14,3,Resolved
+CMP0504,CUS1461,Estimated billing,Walk-in,2026-02-11,2026-02-15,4,Resolved
+CMP0505,CUS0371,Wrong tariff band,Call center,2026-02-12,2026-02-27,15,Escalated
+CMP0506,CUS0624,Faulty meter,Mobile app,2026-02-12,2026-02-20,8,Resolved
+CMP0507,CUS1704,Faulty meter,Walk-in,2026-02-12,2026-02-16,4,Resolved
+CMP0508,CUS1768,Disconnection,Call center,2026-02-12,2026-02-15,3,Resolved
+CMP0509,CUS0741,Estimated billing,Call center,2026-02-13,2026-02-15,2,Resolved
+CMP0510,CUS0988,Billing dispute,Social media,2026-02-13,2026-02-17,4,Resolved
+CMP0511,CUS0601,Billing dispute,Walk-in,2026-02-14,2026-02-19,5,Resolved
+CMP0512,CUS0669,No supply,Social media,2026-02-14,2026-02-17,3,Resolved
+CMP0513,CUS0858,No supply,Walk-in,2026-02-15,2026-02-16,1,Resolved
+CMP0514,CUS1062,Disconnection,Call center,2026-02-15,2026-02-19,4,Resolved
+CMP0515,CUS1375,No supply,Call center,2026-02-15,2026-02-18,3,Resolved
+CMP0516,CUS1804,Faulty meter,Social media,2026-02-15,2026-02-25,10,Resolved
+CMP0517,CUS1143,Low voltage,Call center,2026-02-16,2026-02-24,8,Resolved
+CMP0518,CUS1166,Low voltage,Call center,2026-02-16,2026-02-17,1,Resolved
+CMP0519,CUS0754,No supply,Walk-in,2026-02-17,2026-02-18,1,Resolved
+CMP0520,CUS0876,Faulty meter,Call center,2026-02-17,2026-02-28,11,Resolved
+CMP0521,CUS1781,No supply,Call center,2026-02-17,2026-02-18,1,Resolved
+CMP0522,CUS1598,Billing dispute,Call center,2026-02-18,2026-03-01,11,Resolved
+CMP0523,CUS0857,No supply,Call center,2026-02-19,2026-02-20,1,Resolved
+CMP0524,CUS0002,Faulty meter,Social media,2026-02-20,2026-02-24,4,Resolved
+CMP0525,CUS0550,Billing dispute,Mobile app,2026-02-20,2026-03-01,9,Resolved
+CMP0526,CUS1478,Wrong tariff band,Call center,2026-02-20,2026-03-31,39,Escalated
+CMP0527,CUS0041,Estimated billing,Walk-in,2026-02-21,2026-02-27,6,Resolved
+CMP0528,CUS0121,Low voltage,Walk-in,2026-02-21,2026-02-25,4,Resolved
+CMP0529,CUS1024,Billing dispute,Social media,2026-02-21,2026-02-26,5,Resolved
+CMP0530,CUS1268,No supply,Call center,2026-02-21,2026-02-25,4,Resolved
+CMP0531,CUS1531,Billing dispute,Call center,2026-02-21,2026-03-04,11,Resolved
+CMP0532,CUS1984,Low voltage,Mobile app,2026-02-22,2026-02-24,2,Resolved
+CMP0533,CUS0679,Low voltage,Call center,2026-02-23,2026-02-28,5,Resolved
+CMP0534,CUS1743,Faulty meter,Call center,2026-02-23,2026-03-13,18,Escalated
+CMP0535,CUS1905,Faulty meter,Call center,2026-02-23,2026-02-28,5,Resolved
+CMP0536,CUS0326,Low voltage,Social media,2026-02-24,2026-02-26,2,Resolved
+CMP0537,CUS0483,Billing dispute,Social media,2026-02-24,2026-03-07,11,Resolved
+CMP0538,CUS1190,Wrong tariff band,Walk-in,2026-02-24,2026-03-22,26,Escalated
+CMP0539,CUS0106,Estimated billing,Mobile app,2026-02-25,2026-03-15,18,Escalated
+CMP0540,CUS1392,Billing dispute,Walk-in,2026-02-25,2026-02-27,2,Resolved
+CMP0541,CUS0316,No supply,Walk-in,2026-02-26,2026-03-02,4,Resolved
+CMP0542,CUS1143,No supply,Call center,2026-02-26,2026-02-28,2,Resolved
+CMP0543,CUS1625,Faulty meter,Walk-in,2026-02-26,2026-03-03,5,Resolved
+CMP0544,CUS1928,No supply,Call center,2026-02-26,2026-02-28,2,Resolved
+CMP0545,CUS1513,Disconnection,Walk-in,2026-02-27,2026-03-02,3,Resolved
+CMP0546,CUS1585,Estimated billing,Call center,2026-02-27,2026-03-10,11,Resolved
+CMP0547,CUS1229,Billing dispute,Call center,2026-02-28,2026-03-13,13,Resolved
+CMP0548,CUS1542,Disconnection,Mobile app,2026-03-01,2026-03-04,3,Resolved
+CMP0549,CUS0244,Low voltage,Walk-in,2026-03-02,2026-03-05,3,Resolved
+CMP0550,CUS0436,No supply,Call center,2026-03-02,2026-03-03,1,Resolved
+CMP0551,CUS1679,No supply,Call center,2026-03-02,2026-03-05,3,Resolved
+CMP0552,CUS1708,Disconnection,Mobile app,2026-03-03,2026-03-08,5,Resolved
+CMP0553,CUS1863,Estimated billing,Walk-in,2026-03-03,2026-03-07,4,Resolved
+CMP0554,CUS1165,Estimated billing,Call center,2026-03-04,2026-03-11,7,Resolved
+CMP0555,CUS1318,Billing dispute,Call center,2026-03-04,2026-03-07,3,Resolved
+CMP0556,CUS1947,Estimated billing,Mobile app,2026-03-04,2026-03-11,7,Resolved
+CMP0557,CUS1817,Estimated billing,Call center,2026-03-05,2026-03-14,9,Resolved
+CMP0558,CUS1950,Faulty meter,Social media,2026-03-05,2026-03-27,22,Escalated
+CMP0559,CUS1406,Billing dispute,Walk-in,2026-03-06,2026-03-15,9,Resolved
+CMP0560,CUS0328,Estimated billing,Walk-in,2026-03-07,2026-03-12,5,Resolved
+CMP0561,CUS1043,Wrong tariff band,Call center,2026-03-07,2026-03-28,21,Escalated
+CMP0562,CUS0887,Billing dispute,Social media,2026-03-08,2026-03-18,10,Resolved
+CMP0563,CUS1086,Low voltage,Call center,2026-03-08,2026-03-10,2,Resolved
+CMP0564,CUS1773,Low voltage,Social media,2026-03-08,2026-03-14,6,Resolved
+CMP0565,CUS0996,Disconnection,Walk-in,2026-03-09,2026-03-11,2,Resolved
+CMP0566,CUS1461,Estimated billing,Call center,2026-03-09,2026-03-25,16,Escalated
+CMP0567,CUS0724,No supply,Call center,2026-03-10,2026-03-12,2,Resolved
+CMP0568,CUS0654,No supply,Call center,2026-03-11,2026-03-13,2,Resolved
+CMP0569,CUS0503,No supply,Call center,2026-03-12,2026-03-13,1,Resolved
+CMP0570,CUS0567,Billing dispute,Mobile app,2026-03-12,2026-03-18,6,Resolved
+CMP0571,CUS1158,No supply,Social media,2026-03-12,2026-03-13,1,Resolved
+CMP0572,CUS0988,Disconnection,Call center,2026-03-13,2026-03-17,4,Resolved
+CMP0573,CUS1316,Billing dispute,Call center,2026-03-13,2026-03-18,5,Resolved
+CMP0574,CUS0888,New connection delay,Mobile app,2026-03-14,2026-03-23,9,Resolved
+CMP0575,CUS1093,Low voltage,Call center,2026-03-14,2026-03-17,3,Resolved
+CMP0576,CUS0312,Estimated billing,Walk-in,2026-03-15,2026-03-20,5,Resolved
+CMP0577,CUS0640,Low voltage,Mobile app,2026-03-15,2026-03-19,4,Resolved
+CMP0578,CUS0824,Billing dispute,Walk-in,2026-03-15,2026-03-31,16,Escalated
+CMP0579,CUS1036,Billing dispute,Call center,2026-03-15,2026-03-23,8,Resolved
+CMP0580,CUS1776,No supply,Walk-in,2026-03-15,2026-03-19,4,Resolved
+CMP0581,CUS0601,Estimated billing,Mobile app,2026-03-16,2026-03-23,7,Resolved
+CMP0582,CUS1035,No supply,Mobile app,2026-03-16,2026-03-18,2,Resolved
+CMP0583,CUS0063,Low voltage,Mobile app,2026-03-17,2026-03-27,10,Resolved
+CMP0584,CUS0864,Low voltage,Walk-in,2026-03-17,2026-03-23,6,Resolved
+CMP0585,CUS1421,Wrong tariff band,Walk-in,2026-03-17,2026-03-26,9,Resolved
+CMP0586,CUS0161,Billing dispute,Call center,2026-03-19,2026-03-26,7,Resolved
+CMP0587,CUS1083,Estimated billing,Call center,2026-03-20,2026-03-25,5,Resolved
+CMP0588,CUS1112,New connection delay,Call center,2026-03-20,2026-04-14,25,Escalated
+CMP0589,CUS1123,Faulty meter,Walk-in,2026-03-20,2026-03-28,8,Resolved
+CMP0590,CUS0555,Estimated billing,Walk-in,2026-03-21,2026-03-25,4,Resolved
+CMP0591,CUS1165,Low voltage,Walk-in,2026-03-22,2026-03-26,4,Resolved
+CMP0592,CUS1290,Wrong tariff band,Walk-in,2026-03-22,2026-03-26,4,Resolved
+CMP0593,CUS1052,Wrong tariff band,Call center,2026-03-23,2026-04-10,18,Escalated
+CMP0594,CUS1488,Billing dispute,Mobile app,2026-03-24,2026-04-01,8,Resolved
+CMP0595,CUS1516,No supply,Social media,2026-03-24,2026-03-26,2,Resolved
+CMP0596,CUS0092,Billing dispute,Call center,2026-03-26,2026-04-05,10,Resolved
+CMP0597,CUS1360,No supply,Walk-in,2026-03-26,2026-03-27,1,Resolved
+CMP0598,CUS1185,Low voltage,Call center,2026-03-27,2026-03-30,3,Resolved
+CMP0599,CUS1252,No supply,Mobile app,2026-03-27,2026-04-01,5,Resolved
+CMP0600,CUS1956,No supply,Mobile app,2026-03-27,2026-03-29,2,Resolved
+CMP0601,CUS0366,Estimated billing,Walk-in,2026-03-28,2026-04-01,4,Resolved
+CMP0602,CUS0471,Estimated billing,Call center,2026-03-28,2026-04-04,7,Resolved
+CMP0603,CUS1195,No supply,Walk-in,2026-03-28,2026-03-29,1,Resolved
+CMP0604,CUS1258,Estimated billing,Mobile app,2026-03-28,2026-04-02,5,Resolved
+CMP0605,CUS1140,Low voltage,Mobile app,2026-03-29,2026-04-05,7,Resolved
+CMP0606,CUS0868,Billing dispute,Mobile app,2026-03-31,2026-04-03,3,Resolved
+CMP0607,CUS1275,No supply,Call center,2026-03-31,2026-04-01,1,Resolved
+CMP0608,CUS1452,Billing dispute,Social media,2026-03-31,2026-04-07,7,Resolved
+CMP0609,CUS0719,New connection delay,Walk-in,2026-04-01,2026-04-26,25,Escalated
+CMP0610,CUS0585,Disconnection,Social media,2026-04-02,2026-04-08,6,Resolved
+CMP0611,CUS1033,Disconnection,Mobile app,2026-04-02,2026-04-05,3,Resolved
+CMP0612,CUS0972,Wrong tariff band,Walk-in,2026-04-03,2026-04-10,7,Resolved
+CMP0613,CUS1928,Billing dispute,Walk-in,2026-04-03,2026-04-06,3,Resolved
+CMP0614,CUS0309,Low voltage,Walk-in,2026-04-06,2026-04-11,5,Resolved
+CMP0615,CUS1311,Billing dispute,Call center,2026-04-07,2026-04-12,5,Resolved
+CMP0616,CUS1359,Billing dispute,Call center,2026-04-07,2026-04-24,17,Escalated
+CMP0617,CUS1504,Wrong tariff band,Walk-in,2026-04-07,2026-04-13,6,Resolved
+CMP0618,CUS1504,Low voltage,Walk-in,2026-04-07,2026-04-09,2,Resolved
+CMP0619,CUS0700,No supply,Mobile app,2026-04-10,2026-04-12,2,Resolved
+CMP0620,CUS0726,Disconnection,Call center,2026-04-10,2026-04-14,4,Resolved
+CMP0621,CUS1047,No supply,Social media,2026-04-10,2026-04-11,1,Resolved
+CMP0622,CUS1063,Low voltage,Call center,2026-04-10,2026-04-16,6,Resolved
+CMP0623,CUS1594,No supply,Call center,2026-04-10,2026-04-11,1,Resolved
+CMP0624,CUS0833,No supply,Walk-in,2026-04-11,2026-04-13,2,Resolved
+CMP0625,CUS0739,No supply,Mobile app,2026-04-12,2026-04-17,5,Resolved
+CMP0626,CUS1065,Estimated billing,Call center,2026-04-12,2026-04-19,7,Resolved
+CMP0627,CUS0330,Faulty meter,Mobile app,2026-04-13,2026-04-18,5,Resolved
+CMP0628,CUS1418,Billing dispute,Walk-in,2026-04-13,2026-04-24,11,Resolved
+CMP0629,CUS1828,No supply,Call center,2026-04-13,2026-04-17,4,Resolved
+CMP0630,CUS1069,Estimated billing,Walk-in,2026-04-14,2026-04-18,4,Resolved
+CMP0631,CUS1549,Wrong tariff band,Call center,2026-04-14,2026-04-28,14,Resolved
+CMP0632,CUS0219,Low voltage,Call center,2026-04-15,2026-04-19,4,Resolved
+CMP0633,CUS0570,Disconnection,Mobile app,2026-04-15,2026-04-22,7,Resolved
+CMP0634,CUS0579,Faulty meter,Mobile app,2026-04-15,2026-04-23,8,Resolved
+CMP0635,CUS0899,No supply,Call center,2026-04-15,2026-04-19,4,Resolved
+CMP0636,CUS1163,Estimated billing,Social media,2026-04-15,2026-04-20,5,Resolved
+CMP0637,CUS1970,Billing dispute,Call center,2026-04-15,2026-04-19,4,Resolved
+CMP0638,CUS0495,Billing dispute,Call center,2026-04-16,2026-04-20,4,Resolved
+CMP0639,CUS0204,Faulty meter,Social media,2026-04-17,2026-04-20,3,Resolved
+CMP0640,CUS1428,No supply,Call center,2026-04-17,2026-04-23,6,Resolved
+CMP0641,CUS1732,Billing dispute,Walk-in,2026-04-17,2026-04-21,4,Resolved
+CMP0642,CUS1369,Low voltage,Walk-in,2026-04-18,2026-04-19,1,Resolved
+CMP0643,CUS1420,Estimated billing,Social media,2026-04-18,2026-04-22,4,Resolved
+CMP0644,CUS0603,New connection delay,Walk-in,2026-04-19,2026-04-25,6,Resolved
+CMP0645,CUS0727,Estimated billing,Walk-in,2026-04-19,2026-04-27,8,Resolved
+CMP0646,CUS1616,Estimated billing,Mobile app,2026-04-19,2026-05-03,14,Resolved
+CMP0647,CUS1906,Billing dispute,Call center,2026-04-19,2026-04-25,6,Resolved
+CMP0648,CUS1410,No supply,Call center,2026-04-20,2026-04-21,1,Resolved
+CMP0649,CUS1829,No supply,Walk-in,2026-04-20,2026-04-22,2,Resolved
+CMP0650,CUS0578,Billing dispute,Social media,2026-04-21,2026-04-29,8,Resolved
+CMP0651,CUS1093,Low voltage,Mobile app,2026-04-21,2026-04-22,1,Resolved
+CMP0652,CUS1248,Estimated billing,Walk-in,2026-04-21,2026-04-30,9,Resolved
+CMP0653,CUS0717,Billing dispute,Social media,2026-04-22,2026-04-28,6,Resolved
+CMP0654,CUS0949,Disconnection,Mobile app,2026-04-22,2026-04-24,2,Resolved
+CMP0655,CUS1166,Estimated billing,Walk-in,2026-04-22,2026-05-04,12,Resolved
+CMP0656,CUS1560,Billing dispute,Walk-in,2026-04-22,2026-04-27,5,Resolved
+CMP0657,CUS1675,Billing dispute,Call center,2026-04-22,2026-04-29,7,Resolved
+CMP0658,CUS1026,No supply,Mobile app,2026-04-23,2026-04-28,5,Resolved
+CMP0659,CUS1308,Billing dispute,Call center,2026-04-23,2026-04-29,6,Resolved
+CMP0660,CUS1578,No supply,Mobile app,2026-04-23,2026-04-24,1,Resolved
+CMP0661,CUS0073,Wrong tariff band,Walk-in,2026-04-24,2026-05-01,7,Resolved
+CMP0662,CUS1572,Low voltage,Mobile app,2026-04-24,2026-04-29,5,Resolved
+CMP0663,CUS0576,Low voltage,Mobile app,2026-04-25,2026-04-29,4,Resolved
+CMP0664,CUS1484,Estimated billing,Mobile app,2026-04-25,2026-04-30,5,Resolved
+CMP0665,CUS1366,New connection delay,Call center,2026-04-26,2026-05-18,22,Escalated
+CMP0666,CUS1676,Billing dispute,Call center,2026-04-27,2026-05-05,8,Resolved
+CMP0667,CUS0625,Estimated billing,Call center,2026-04-28,2026-05-07,9,Resolved
+CMP0668,CUS0786,Faulty meter,Mobile app,2026-04-28,2026-05-04,6,Resolved
+CMP0669,CUS1914,No supply,Walk-in,2026-04-28,2026-04-30,2,Resolved
+CMP0670,CUS0099,Wrong tariff band,Walk-in,2026-04-29,2026-05-04,5,Resolved
+CMP0671,CUS1972,Low voltage,Call center,2026-04-29,2026-05-04,5,Resolved
+CMP0672,CUS0773,No supply,Walk-in,2026-04-30,2026-05-03,3,Resolved
+CMP0673,CUS1114,Estimated billing,Call center,2026-04-30,2026-05-15,15,Escalated
+CMP0674,CUS1132,Estimated billing,Call center,2026-04-30,2026-05-24,24,Escalated
+CMP0675,CUS1708,Low voltage,Walk-in,2026-04-30,2026-05-06,6,Resolved
+CMP0676,CUS1201,Billing dispute,Walk-in,2026-05-01,2026-05-08,7,Resolved
+CMP0677,CUS1388,Faulty meter,Call center,2026-05-02,2026-05-11,9,Resolved
+CMP0678,CUS1962,Faulty meter,Call center,2026-05-02,2026-05-07,5,Resolved
+CMP0679,CUS0580,Disconnection,Walk-in,2026-05-03,2026-05-07,4,Resolved
+CMP0680,CUS1131,Low voltage,Mobile app,2026-05-03,2026-05-06,3,Resolved
+CMP0681,CUS1173,No supply,Call center,2026-05-03,2026-05-08,5,Resolved
+CMP0682,CUS0165,Wrong tariff band,Call center,2026-05-04,2026-05-13,9,Resolved
+CMP0683,CUS0591,Estimated billing,Mobile app,2026-05-04,2026-05-11,7,Resolved
+CMP0684,CUS1484,Estimated billing,Call center,2026-05-04,2026-05-09,5,Resolved
+CMP0685,CUS1506,Faulty meter,Walk-in,2026-05-04,2026-05-10,6,Resolved
+CMP0686,CUS0042,Faulty meter,Call center,2026-05-05,2026-05-11,6,Resolved
+CMP0687,CUS0092,No supply,Call center,2026-05-05,2026-05-06,1,Resolved
+CMP0688,CUS0251,Billing dispute,Call center,2026-05-05,2026-05-11,6,Resolved
+CMP0689,CUS0775,Disconnection,Call center,2026-05-05,2026-05-08,3,Resolved
+CMP0690,CUS1110,No supply,Call center,2026-05-05,2026-05-07,2,Resolved
+CMP0691,CUS1313,No supply,Call center,2026-05-05,2026-05-08,3,Resolved
+CMP0692,CUS1763,Low voltage,Call center,2026-05-05,2026-05-13,8,Resolved
+CMP0693,CUS0468,Estimated billing,Walk-in,2026-05-06,2026-05-17,11,Resolved
+CMP0694,CUS1010,Low voltage,Call center,2026-05-06,2026-05-10,4,Resolved
+CMP0695,CUS1006,Billing dispute,Social media,2026-05-07,2026-05-12,5,Resolved
+CMP0696,CUS1084,Faulty meter,Call center,2026-05-07,2026-05-20,13,Resolved
+CMP0697,CUS1345,Billing dispute,Walk-in,2026-05-08,2026-05-14,6,Resolved
+CMP0698,CUS1882,Low voltage,Walk-in,2026-05-10,2026-05-18,8,Resolved
+CMP0699,CUS0645,Faulty meter,Call center,2026-05-11,2026-05-23,12,Resolved
+CMP0700,CUS0917,Faulty meter,Walk-in,2026-05-11,2026-05-20,9,Resolved
+CMP0701,CUS1786,Billing dispute,Mobile app,2026-05-11,2026-05-22,11,Resolved
+CMP0702,CUS0298,Estimated billing,Walk-in,2026-05-12,2026-05-21,9,Resolved
+CMP0703,CUS0758,Disconnection,Call center,2026-05-12,2026-05-14,2,Resolved
+CMP0704,CUS1047,No supply,Walk-in,2026-05-12,2026-05-14,2,Resolved
+CMP0705,CUS1956,Billing dispute,Mobile app,2026-05-12,2026-05-14,2,Resolved
+CMP0706,CUS0547,Faulty meter,Walk-in,2026-05-13,2026-06-14,32,Escalated
+CMP0707,CUS0839,No supply,Call center,2026-05-14,2026-05-18,4,Resolved
+CMP0708,CUS0670,No supply,Mobile app,2026-05-15,2026-05-16,1,Resolved
+CMP0709,CUS0725,Estimated billing,Walk-in,2026-05-15,2026-05-24,9,Resolved
+CMP0710,CUS0785,Low voltage,Walk-in,2026-05-15,2026-05-19,4,Resolved
+CMP0711,CUS1337,Low voltage,Mobile app,2026-05-15,2026-05-19,4,Resolved
+CMP0712,CUS0620,Billing dispute,Walk-in,2026-05-16,2026-05-22,6,Resolved
+CMP0713,CUS1054,Low voltage,Mobile app,2026-05-16,2026-05-21,5,Resolved
+CMP0714,CUS1876,Estimated billing,Social media,2026-05-16,2026-05-24,8,Resolved
+CMP0715,CUS0231,Disconnection,Social media,2026-05-17,2026-05-19,2,Resolved
+CMP0716,CUS0506,Billing dispute,Call center,2026-05-17,2026-05-26,9,Resolved
+CMP0717,CUS0519,Disconnection,Mobile app,2026-05-17,2026-05-18,1,Resolved
+CMP0718,CUS1342,Low voltage,Call center,2026-05-17,2026-05-19,2,Resolved
+CMP0719,CUS0716,Estimated billing,Call center,2026-05-18,2026-05-26,8,Resolved
+CMP0720,CUS1748,Estimated billing,Call center,2026-05-18,2026-06-08,21,Escalated
+CMP0721,CUS0946,Billing dispute,Call center,2026-05-20,2026-05-23,3,Resolved
+CMP0722,CUS1928,Low voltage,Walk-in,2026-05-20,2026-05-23,3,Resolved
+CMP0723,CUS0341,Billing dispute,Walk-in,2026-05-21,2026-05-27,6,Resolved
+CMP0724,CUS1690,Billing dispute,Call center,2026-05-21,2026-05-26,5,Resolved
+CMP0725,CUS0124,No supply,Call center,2026-05-22,2026-05-23,1,Resolved
+CMP0726,CUS1696,Estimated billing,Walk-in,2026-05-22,2026-06-02,11,Resolved
+CMP0727,CUS1830,Faulty meter,Social media,2026-05-22,2026-05-28,6,Resolved
+CMP0728,CUS0815,Low voltage,Mobile app,2026-05-23,2026-05-25,2,Resolved
+CMP0729,CUS1340,Billing dispute,Walk-in,2026-05-24,2026-05-31,7,Resolved
+CMP0730,CUS1723,New connection delay,Walk-in,2026-05-24,2026-06-07,14,Resolved
+CMP0731,CUS0280,Low voltage,Walk-in,2026-05-26,2026-05-30,4,Resolved
+CMP0732,CUS1679,Billing dispute,Call center,2026-05-26,2026-05-31,5,Resolved
+CMP0733,CUS1015,Faulty meter,Walk-in,2026-05-27,2026-06-01,5,Resolved
+CMP0734,CUS1469,No supply,Call center,2026-05-27,2026-05-29,2,Resolved
+CMP0735,CUS1847,Low voltage,Walk-in,2026-05-27,2026-05-30,3,Resolved
+CMP0736,CUS0007,Faulty meter,Mobile app,2026-05-28,2026-06-08,11,Resolved
+CMP0737,CUS0639,Low voltage,Call center,2026-05-28,2026-06-05,8,Resolved
+CMP0738,CUS0894,Low voltage,Call center,2026-05-28,2026-05-31,3,Resolved
+CMP0739,CUS1694,No supply,Social media,2026-05-28,2026-05-29,1,Resolved
+CMP0740,CUS0092,Estimated billing,Walk-in,2026-05-29,2026-06-01,3,Resolved
+CMP0741,CUS0364,Low voltage,Walk-in,2026-05-29,2026-05-31,2,Resolved
+CMP0742,CUS1773,No supply,Social media,2026-05-29,2026-06-02,4,Resolved
+CMP0743,CUS0277,Billing dispute,Social media,2026-05-30,2026-06-05,6,Resolved
+CMP0744,CUS0554,Estimated billing,Call center,2026-05-30,2026-06-03,4,Resolved
+CMP0745,CUS1761,Billing dispute,Mobile app,2026-05-30,2026-06-18,19,Escalated
+CMP0746,CUS1970,Estimated billing,Walk-in,2026-05-30,2026-06-03,4,Resolved
+CMP0747,CUS1881,Estimated billing,Call center,2026-05-31,2026-06-05,5,Resolved
+CMP0748,CUS0003,Estimated billing,Call center,2026-06-03,2026-06-05,2,Resolved
+CMP0749,CUS0701,Billing dispute,Walk-in,2026-06-03,2026-06-07,4,Resolved
+CMP0750,CUS1233,No supply,Social media,2026-06-03,2026-06-04,1,Resolved
+CMP0751,CUS1445,No supply,Walk-in,2026-06-03,2026-06-06,3,Resolved
+CMP0752,CUS0464,Low voltage,Mobile app,2026-06-05,2026-06-12,7,Resolved
+CMP0753,CUS0492,Estimated billing,Call center,2026-06-05,2026-06-07,2,Resolved
+CMP0754,CUS1214,Billing dispute,Social media,2026-06-05,2026-06-12,7,Resolved
+CMP0755,CUS0300,Billing dispute,Call center,2026-06-06,2026-06-09,3,Resolved
+CMP0756,CUS1260,Billing dispute,Call center,2026-06-08,2026-06-13,5,Resolved
+CMP0757,CUS1805,No supply,Call center,2026-06-08,2026-06-10,2,Resolved
+CMP0758,CUS0246,Low voltage,Social media,2026-06-10,2026-06-19,9,Resolved
+CMP0759,CUS1260,New connection delay,Walk-in,2026-06-10,2026-06-26,16,Escalated
+CMP0760,CUS1579,Faulty meter,Call center,2026-06-11,2026-06-27,16,Escalated
+CMP0761,CUS1938,Faulty meter,Walk-in,2026-06-11,2026-06-18,7,Resolved
+CMP0762,CUS1035,Low voltage,Call center,2026-06-12,2026-06-16,4,Resolved
+CMP0763,CUS1079,No supply,Call center,2026-06-12,2026-06-13,1,Resolved
+CMP0764,CUS1784,Billing dispute,Call center,2026-06-12,2026-06-14,2,Resolved
+CMP0765,CUS1932,No supply,Walk-in,2026-06-12,2026-06-15,3,Resolved
+CMP0766,CUS1177,Billing dispute,Social media,2026-06-13,2026-06-15,2,Resolved
+CMP0767,CUS1358,No supply,Walk-in,2026-06-13,2026-06-14,1,Resolved
+CMP0768,CUS1883,Low voltage,Mobile app,2026-06-13,2026-06-20,7,Resolved
+CMP0769,CUS0555,No supply,Call center,2026-06-14,2026-06-16,2,Resolved
+CMP0770,CUS0115,Faulty meter,Social media,2026-06-16,,,Open
+CMP0771,CUS1517,Faulty meter,Mobile app,2026-06-16,2026-06-18,2,Resolved
+CMP0772,CUS1693,Billing dispute,Walk-in,2026-06-16,2026-06-18,2,Resolved
+CMP0773,CUS1626,Billing dispute,Call center,2026-06-17,2026-06-19,2,Resolved
+CMP0774,CUS0804,Wrong tariff band,Call center,2026-06-18,,,Open
+CMP0775,CUS1977,No supply,Mobile app,2026-06-18,2026-06-19,1,Resolved
+CMP0776,CUS0296,Faulty meter,Call center,2026-06-19,2026-06-29,10,Resolved
+CMP0777,CUS1093,Faulty meter,Call center,2026-06-19,2026-06-27,8,Resolved
+CMP0778,CUS1722,Billing dispute,Call center,2026-06-19,2026-06-24,5,Resolved
+CMP0779,CUS0822,Low voltage,Mobile app,2026-06-20,,,Open
+CMP0780,CUS1481,No supply,Social media,2026-06-20,2026-06-23,3,Resolved
+CMP0781,CUS1995,Faulty meter,Call center,2026-06-20,,,Open
+CMP0782,CUS1739,Faulty meter,Call center,2026-06-22,2026-06-27,5,Resolved
+CMP0783,CUS0023,Billing dispute,Call center,2026-06-23,2026-06-27,4,Resolved
+CMP0784,CUS0200,Billing dispute,Mobile app,2026-06-23,,,Open
+CMP0785,CUS1136,Billing dispute,Social media,2026-06-24,2026-06-30,6,Resolved
+CMP0786,CUS1675,Faulty meter,Mobile app,2026-06-24,,,Open
+CMP0787,CUS0213,Wrong tariff band,Social media,2026-06-25,,,Open
+CMP0788,CUS0466,Estimated billing,Mobile app,2026-06-26,2026-06-29,3,Resolved
+CMP0789,CUS0830,Low voltage,Call center,2026-06-26,,,Open
+CMP0790,CUS0863,Low voltage,Mobile app,2026-06-26,2026-06-28,2,Resolved
+CMP0791,CUS1307,Low voltage,Call center,2026-06-26,2026-06-29,3,Resolved
+CMP0792,CUS0003,Disconnection,Call center,2026-06-27,2026-06-30,3,Resolved
+CMP0793,CUS0208,Low voltage,Call center,2026-06-27,,,Open
+CMP0794,CUS1401,Billing dispute,Walk-in,2026-06-27,,,Open
+CMP0795,CUS0011,Wrong tariff band,Walk-in,2026-06-28,,,Open
+CMP0796,CUS1650,Low voltage,Walk-in,2026-06-28,,,Open
+CMP0797,CUS0604,Estimated billing,Call center,2026-06-29,,,Open
+CMP0798,CUS0607,No supply,Call center,2026-06-29,,,Open
+CMP0799,CUS1032,Wrong tariff band,Mobile app,2026-06-29,,,Open
+CMP0800,CUS1863,Wrong tariff band,Social media,2026-06-29,,,Open
