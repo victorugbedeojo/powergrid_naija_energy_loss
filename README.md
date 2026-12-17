@@ -8,11 +8,11 @@
 
 **Page 1: Energy Loss and Revenue Analysis**
 
-![Energy loss and revenue dashboard](images/Revenue.png)
+![Energy loss and revenue dashboard](Revenue.png)
 
 **Page 2: Reliability and Customer Experience**
 
-![Reliability and customer experience dashboard](images/Customers.png)
+![Reliability and customer experience dashboard](Customers.png)
 
 ## Business problem
 
